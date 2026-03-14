@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="testBoilerPlate23 - A production-ready HTML/CSS project">
+    <meta name="keywords" content="html, css, boilerplate, responsive">
+    <meta name="author" content="">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="">
+    <meta property="og:title" content="testBoilerPlate23">
+    <meta property="og:description" content="A production-ready HTML/CSS project">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="">
+    <meta property="twitter:title" content="testBoilerPlate23">
+    <meta property="twitter:description" content="A production-ready HTML/CSS project">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="src/css/normalize.css">
+    <link rel="stylesheet" href="src/css/styles.css">
+    
+    <title>testBoilerPlate23</title>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="container">
+                <div class="nav__brand">
+                    <h1 class="logo">testBoilerPlate23</h1>
+                </div>
+                <ul class="nav__menu">
+                    <li class="nav__item">
+                        <a href="#home" class="nav__link">Home</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#about" class="nav__link">About</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#services" class="nav__link">Services</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#contact" class="nav__link">Contact</a>
+                    </li>
+                </ul>
+                <button class="nav__toggle" aria-label="Toggle navigation menu">
+                    <span class="nav__toggle-line"></span>
+                    <span class="nav__toggle-line"></span>
+                    <span class="nav__toggle-line"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero__content">
+                    <h1 class="hero__title">Welcome to testBoilerPlate23</h1>
+                    <p class="hero__description">
+                        A production-ready HTML/CSS boilerplate project with modern best practices,
+                        responsive design, and clean architecture.
+                    </p>
+                    <div class="hero__actions">
+                        <a href="#about" class="btn btn--primary">Get Started</a>
+                        <a href="#contact" class="btn btn--secondary">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section__title">About This Project</h2>
+                <div class="grid grid--2-col">
+                    <div class="card">
+                        <h3 class="card__title">Modern Standards</h3>
+                        <p class="card__content">
+                            Built with HTML5 semantic elements and CSS3 modern features,
+                            following web accessibility guidelines and best practices.
+                        </p>
+                    </div>
+                    <div class="card">
+                        <h3 class="card__title">Responsive Design</h3>
+                        <p class="card__content">
+                            Mobile-first approach with flexible grid system and responsive
+                            components that work on all devices and screen sizes.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="section section--alt">
+            <div class="container">
+                <h2 class="section__title">Features</h2>
+                <div class="grid grid--3-col">
+                    <div class="feature">
+                        <div class="feature__icon">🚀</div>
+                        <h3 class="feature__title">Performance</h3>
+                        <p class="feature__content">Optimized for speed with minimal CSS and clean markup.</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature__icon">📱</div>
+                        <h3 class="feature__title">Responsive</h3>
+                        <p class="feature__content">Looks great on desktop, tablet, and mobile devices.</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature__icon">♿</div>
+                        <h3 class="feature__title">Accessible</h3>
+                        <p class="feature__content">Built with accessibility in mind for all users.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__section">
+                    <h3 class="footer__title">testBoilerPlate23</h3>
+                    <p class="footer__description">
+                        A modern HTML/CSS boilerplate for building responsive web applications.
+                    </p>
+                </div>
+                <div class="footer__section">
+                    <h4 class="footer__subtitle">Quick Links</h4>
+                    <ul class="footer__links">
+                        <li><a href="#home" class="footer__link">Home</a></li>
+                        <li><a href="#about" class="footer__link">About</a></li>
+                        <li><a href="#services" class="footer__link">Services</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copyright">
+                    &copy; 2024 testBoilerPlate23. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="src/js/main.js"></script>
+</body>
+</html>

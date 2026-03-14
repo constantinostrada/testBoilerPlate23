@@ -1,0 +1,36 @@
+{
+  "name": "testboilerplate23",
+  "version": "1.0.0",
+  "description": "A production-ready HTML/CSS boilerplate project",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve -s .",
+    "build": "npm run minify:css && npm run minify:html",
+    "minify:css": "cleancss -o dist/css/styles.min.css src/css/styles.css",
+    "minify:html": "html-minifier --collapse-whitespace --remove-comments --minify-css --minify-js -o dist/index.html index.html",
+    "lint:css": "stylelint src/css/**/*.css",
+    "lint:html": "htmlhint index.html",
+    "format": "prettier --write \"**/*.{html,css,js,json,md}\"",
+    "validate": "npm run lint:css && npm run lint:html",
+    "dev": "live-server --port=3000"
+  },
+  "keywords": [
+    "html",
+    "css",
+    "boilerplate",
+    "frontend",
+    "responsive"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "clean-css-cli": "^5.6.2",
+    "html-minifier": "^4.0.0",
+    "htmlhint": "^1.1.4",
+    "live-server": "^1.2.2",
+    "prettier": "^3.0.0",
+    "serve": "^14.2.0",
+    "stylelint": "^15.10.0",
+    "stylelint-config-standard": "^34.0.0"
+  }
+}
