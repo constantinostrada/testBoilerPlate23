@@ -2,9 +2,10 @@
   "name": "testboilerplate23",
   "version": "1.0.0",
   "description": "A production-ready HTML/CSS boilerplate project",
-  "main": "index.html",
+  "main": "server.js",
   "scripts": {
-    "start": "serve -s .",
+    "start": "node server.js",
+    "start:api": "node server.js",
     "build": "npm run minify:css && npm run minify:html",
     "minify:css": "cleancss -o dist/css/styles.min.css src/css/styles.css",
     "minify:html": "html-minifier --collapse-whitespace --remove-comments --minify-css --minify-js -o dist/index.html index.html",
@@ -12,7 +13,8 @@
     "lint:html": "htmlhint index.html",
     "format": "prettier --write \"**/*.{html,css,js,json,md}\"",
     "validate": "npm run lint:css && npm run lint:html",
-    "dev": "live-server --port=3000"
+    "dev": "live-server --port=3000",
+    "test": "node tests/items.test.js"
   },
   "keywords": [
     "html",
