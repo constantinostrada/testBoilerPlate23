@@ -2,9 +2,9 @@
   "name": "testboilerplate23",
   "version": "1.0.0",
   "description": "A production-ready HTML/CSS boilerplate project",
-  "main": "index.html",
+  "main": "server.js",
   "scripts": {
-    "start": "serve -s .",
+    "start": "node server.js",
     "build": "npm run minify:css && npm run minify:html",
     "minify:css": "cleancss -o dist/css/styles.min.css src/css/styles.css",
     "minify:html": "html-minifier --collapse-whitespace --remove-comments --minify-css --minify-js -o dist/index.html index.html",
@@ -12,7 +12,8 @@
     "lint:html": "htmlhint index.html",
     "format": "prettier --write \"**/*.{html,css,js,json,md}\"",
     "validate": "npm run lint:css && npm run lint:html",
-    "dev": "live-server --port=3000"
+    "dev": "live-server --port=3000",
+    "test": "jest --runInBand --forceExit"
   },
   "keywords": [
     "html",
@@ -27,10 +28,19 @@
     "clean-css-cli": "^5.6.2",
     "html-minifier": "^4.0.0",
     "htmlhint": "^1.1.4",
+    "jest": "^29.7.0",
     "live-server": "^1.2.2",
     "prettier": "^3.0.0",
     "serve": "^14.2.0",
     "stylelint": "^15.10.0",
-    "stylelint-config-standard": "^34.0.0"
+    "stylelint-config-standard": "^34.0.0",
+    "supertest": "^6.3.4"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "testMatch": ["**/__tests__/**/*.test.js", "**/*.test.js"]
   }
 }
